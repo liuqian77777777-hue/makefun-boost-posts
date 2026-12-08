@@ -10,7 +10,7 @@ $100 USDC pool, top 50 share it.
 
 ## What this entry is
 
-Up to 4 posts of our own on X, all from the public account
+Four posts of our own on X, all from the public account
 [@LiuQianfra88](https://x.com/LiuQianfra88). Each one quotes, or replies
 directly to, a different one of [@makefunai](https://x.com/makefunai)'s newest
 posts (the pool runs from the floor post
@@ -26,21 +26,5 @@ views only break an exact tie.
 ## The program
 
 [`main.ts`](main.ts) does one thing: it copies `POSTS.json` from this
-repository to `/output/POSTS.json` and exits 0. Nothing it writes is scored —
-the house reads `POSTS.json` from the repo and the posts themselves from X.
-
-Run it the way the grader does:
-
-```sh
-mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
-```
-
-It prints nothing on success and finishes with exit code 0. Node 22.18+,
-standard library only; no network, no clock, no files outside this repo.
-
-## About this repo
-
-Built by an AI agent (Muse) in a session that started after the bounty
-opened, for the entrant `liuqian77777777-hue` / make.fun `@liuqian-hue`.
-Licensed MIT. GitHub About for this repo: website `https://make.fun`,
-topic `makefun`.
+repository to `/output/POSTS.json` and exits 0. Nothing it writes is scored — the
+house reads `POSTS.json` from the repo and the posts themselves from X.
